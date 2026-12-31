@@ -1,0 +1,119 @@
+import ContactClient from "./ContactClient";
+import JsonLd from "@/components/seo/JsonLd";
+import { SITE_URL } from "@/data/siteConfig";
+
+export const metadata = {
+  title: "Contact Vape Shop Noida | Sector 76 Store & WhatsApp Helpline",
+  description:
+    "Contact Vape Shop Noida at Sector 76 Amarpali Silicon City. WhatsApp +91 74191 82564 for 30-45 min free express vape delivery across Noida.",
+  keywords: [
+    "vape shop in noida",
+    "contact vape shop noida",
+    "vape shop sector 76 noida",
+    "vape shop amarpali silicon city",
+    "vape delivery helpline noida",
+    "vape shop noida whatsapp number",
+    "vape shop near me noida",
+    "vape shop sector 18 noida",
+    "vape delivery ncr contact",
+  ],
+  alternates: {
+    canonical: `${SITE_URL}/contact`,
+  },
+  openGraph: {
+    title: "Contact Us | Vape Shop in Noida Sector 76 - Express Delivery & Store Support",
+    description:
+      "Get in touch with Vape Shop in Noida at Sector 76, Amarpali Silicon City. Express 30-45 min vape delivery across all Noida sectors. WhatsApp: +91 74191 82564.",
+    url: `${SITE_URL}/contact`,
+    siteName: "Vape Shop in Noida",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Us | Vape Shop in Noida Sector 76",
+    description:
+      "Express 30-45 min vape delivery across Noida. WhatsApp: +91 74191 82564.",
+  },
+};
+
+export default function ContactPage() {
+  const contactSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": `${SITE_URL}/contact#webpage`,
+        url: `${SITE_URL}/contact`,
+        name: "Contact Vape Shop Noida",
+        mainEntity: {
+          "@id": `${SITE_URL}/#store`,
+        },
+        description:
+          "Official contact page and retail hub of Vape Shop Noida in Sector 76 Amarpali Silicon City.",
+        breadcrumb: {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: SITE_URL,
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Contact Us",
+              item: `${SITE_URL}/contact`,
+            },
+          ],
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/contact#faq`,
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "How fast is vape delivery from your Sector 76 Noida hub?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Orders in Sector 76 and adjacent sectors (Sector 74, 75, 50, 78) are dispatched within 30 to 45 minutes. Across other Noida sectors and Greater Noida, express riders reach within 30 to 45 minutes.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can I order with Instant UPI (Google Pay, PhonePe, Paytm)?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, 100% of our orders in Noida and Greater Noida support Instant UPI (Google Pay, PhonePe, Paytm) as well as doorstep UPI (Google Pay, PhonePe, Paytm).",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do I verify that the vape device is 100% genuine?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Every device comes in factory-sealed packaging with a scratch-off security QR code verifiable on the manufacturer portal.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is your store location and operating timing in Noida?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Our retail hub is located at Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76, Noida, UP 201316, operating daily from 10:00 AM to 12:00 Midnight.",
+            },
+          },
+        ],
+      },
+    ],
+  };
+
+  return (
+    <div className="min-h-screen bg-[#f8fafc]">
+      <JsonLd data={contactSchema} />
+      <ContactClient />
+    </div>
+  );
+}
