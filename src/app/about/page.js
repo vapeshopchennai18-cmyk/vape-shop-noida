@@ -110,9 +110,9 @@ export default function AboutPage() {
     {
       icon: FiUsers,
       iconColor: "text-indigo-600 bg-indigo-50 border-indigo-100",
-      value: "5,000+",
-      label: "Happy Noida Vapers",
-      subtext: "4.9/5 average satisfaction score",
+      value: "48+ Zones",
+      label: "Noida & NCR Coverage",
+      subtext: "Sector 76 hub & express corridors",
     },
   ];
 

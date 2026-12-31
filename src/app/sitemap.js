@@ -2,9 +2,11 @@ import { products } from "@/data/products";
 import { locations } from "@/data/locations";
 import { SITE_URL } from "@/data/siteConfig";
 
+export const dynamic = "force-static";
+
 export default function sitemap() {
   const baseUrl = SITE_URL;
-  const now = new Date();
+  const now = new Date("2026-12-31T00:00:00.000Z");
 
   // 1. Core Primary Static Pages
   const staticRoutes = [

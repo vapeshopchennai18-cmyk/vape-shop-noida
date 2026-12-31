@@ -17,7 +17,7 @@ import JsonLd from "@/components/seo/JsonLd";
 export const metadata = {
   title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
   description:
-    "#1 Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
+    "Best Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",

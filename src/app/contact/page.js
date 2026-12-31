@@ -47,7 +47,28 @@ export default function ContactPage() {
         url: `${SITE_URL}/contact`,
         name: "Contact Vape Shop Noida",
         mainEntity: {
+          "@type": "Store",
           "@id": `${SITE_URL}/#store`,
+          name: "Vape Shop Noida",
+          telephone: "+917419182564",
+          email: "vapeshopnoida18@gmail.com",
+          hasMap: "https://maps.google.com/?q=Amrapali+Silicon+City+Sector+76+Noida",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress:
+              "Shop no 38,39, Lower Ground Floor, Street 76, Market, Amarpali Silicon City, Sector 76",
+            addressLocality: "Noida",
+            addressRegion: "Uttar Pradesh",
+            postalCode: "201316",
+            addressCountry: "IN",
+          },
+          contactPoint: {
+            "@type": "ContactPoint",
+            telephone: "+917419182564",
+            contactType: "customer service",
+            areaServed: ["Noida", "Greater Noida", "Ghaziabad", "Delhi NCR"],
+            availableLanguage: ["English", "Hindi"],
+          },
         },
         description:
           "Official contact page and retail hub of Vape Shop Noida in Sector 76 Amarpali Silicon City.",

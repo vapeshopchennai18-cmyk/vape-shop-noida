@@ -90,6 +90,7 @@ export default function Footer() {
     { title: "Vape Home Delivery Noida", href: "/vape-delivery/vape-home-delivery-noida" },
     { title: "IQOS TEREA Noida", href: "/vape-delivery/iqos-terea-noida" },
     { title: "Elf Bar Vape Noida", href: "/vape-delivery/elf-bar-vape-noida" },
+    { title: "IGET Vape Noida", href: "/vape-delivery/iget-vape-noida" },
     { title: "Disposable Vape Noida", href: "/vape-delivery/disposable-vape-noida" },
     { title: "Late Night Vape Noida", href: "/vape-delivery/night-vape-delivery-noida" },
     { title: "Sector 76 Delivery", href: "/vape-delivery/sector-76-noida" },

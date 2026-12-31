@@ -1718,6 +1718,39 @@ export const locations = [
         "a": "We accept and dispatch express orders daily from 10:00 AM until 11:59 PM across Noida."
       }
     ]
+  },
+  {
+    "slug": "iget-vape-noida",
+    "name": "IGET Vape Noida",
+    "title": "IGET Vape in Noida | Move B50000 & B5000 30-Min Delivery",
+    "h1": "IGET Vape in Noida – Move 50K & B5000 Original Stock",
+    "metaDescription": "Buy 100% original IGET vapes in Noida (IGET Move B50000 & IGET B5000). Scratch-QR verified stock with 30-45 min free doorstep delivery & Instant UPI.",
+    "keywords": [
+      "iget vape noida",
+      "buy iget vape online noida",
+      "iget move b50000 noida",
+      "iget b5000 noida",
+      "iget disposable vape noida"
+    ],
+    "deliveryTime": "30 Mins",
+    "subtext": "QR Verified Authentic IGET Stock",
+    "landmarks": [
+      "IGET Move B50000 (All Flavors)",
+      "IGET B5000 Digital Display",
+      "Sector 76, 18, 62 & 137 Express Delivery",
+      "Greater Noida & NCR Same-Day Dispatch"
+    ],
+    "intro": "Looking for genuine IGET disposable vapes in Noida? We stock the latest IGET Move B50000 and IGET B5000 models in factory-sealed boxes with scratch-off QR verification and 30-45 minute free delivery across Noida & NCR.",
+    "faqs": [
+      {
+        "q": "Which IGET vape models are available in Noida?",
+        "a": "We stock IGET Move B50000 (Blueberry Raspberry Ice, Cherry Berry Ice, Strawberry Kiwi Watermelon, Original Blue Monster) and IGET B5000."
+      },
+      {
+        "q": "Are your IGET vapes 100% genuine?",
+        "a": "Yes, every IGET box comes factory-sealed with an official scratch-and-verify QR code."
+      }
+    ]
   }
 ];
 

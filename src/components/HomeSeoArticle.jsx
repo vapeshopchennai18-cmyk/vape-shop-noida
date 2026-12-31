@@ -30,6 +30,7 @@ export default function HomeSeoArticle() {
     { label: "Vape Home Delivery Noida", href: "/vape-delivery/vape-home-delivery-noida" },
     { label: "IQOS TEREA Noida", href: "/vape-delivery/iqos-terea-noida" },
     { label: "Elf Bar Vape Noida", href: "/vape-delivery/elf-bar-vape-noida" },
+    { label: "IGET Vape Noida", href: "/vape-delivery/iget-vape-noida" },
     { label: "Disposable Vape Noida", href: "/vape-delivery/disposable-vape-noida" },
     { label: "Late Night Vape Noida", href: "/vape-delivery/night-vape-delivery-noida" },
     { label: "Sector 12 & 22 Noida", href: "/vape-delivery/sector-12-22-noida" },
