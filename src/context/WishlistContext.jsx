@@ -1,36 +1,43 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect } from "react";
+import { createContext, useContext, useState, useEffect, useRef } from "react";
 
 const WishlistContext = createContext(null);
 
 export function WishlistProvider({ children }) {
   const [wishlist, setWishlist] = useState([]);
-  const [mounted, setMounted] = useState(false);
+  const hydratedRef = useRef(false);
 
-  // Load wishlist from localStorage on mount
+  // Load wishlist from localStorage after mount without triggering cascading sync setState
   useEffect(() => {
-    setMounted(true);
-    try {
-      const saved = localStorage.getItem("vape_shop_noida_wishlist");
-      if (saved) {
-        setWishlist(JSON.parse(saved));
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
+      hydratedRef.current = true;
+      try {
+        const saved = localStorage.getItem("vape_shop_noida_wishlist");
+        if (saved) {
+          setWishlist(JSON.parse(saved));
+        }
+      } catch {
+        // Fallback
       }
-    } catch {
-      // Fallback
-    }
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
   // Persist to localStorage
   useEffect(() => {
-    if (mounted) {
+    if (hydratedRef.current) {
       try {
         localStorage.setItem("vape_shop_noida_wishlist", JSON.stringify(wishlist));
       } catch {
         // Fallback
       }
     }
-  }, [wishlist, mounted]);
+  }, [wishlist]);
 
   const toggleWishlist = (product) => {
     setWishlist((prev) => {

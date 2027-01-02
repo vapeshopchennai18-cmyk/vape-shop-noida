@@ -6,6 +6,35 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: "/vape-delivery/sector-52-noida",
+        destination: "/vape-delivery/sector-51-52-noida",
+        permanent: true,
+      },
+      {
+        source: "/vape-delivery/sector-120-noida",
+        destination: "/vape-delivery/sector-120-121-122-noida",
+        permanent: true,
+      },
+      {
+        source: "/vape-delivery/sector-44-noida",
+        destination: "/vape-delivery/sector-44-botanical-garden",
+        permanent: true,
+      },
+      {
+        source: "/vape-delivery/sector-77-noida",
+        destination: "/vape-delivery/sector-77-78-noida",
+        permanent: true,
+      },
+      {
+        source: "/vape-delivery/sector-78-noida",
+        destination: "/vape-delivery/sector-77-78-noida",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

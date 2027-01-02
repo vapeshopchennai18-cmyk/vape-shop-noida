@@ -21,9 +21,18 @@ export async function generateMetadata({ params }) {
     };
   }
 
+  const priceLabel = `₹${product.price.toLocaleString("en-IN")}`;
+  const suffix = ` | Vape Shop Noida`;
+  const shortName =
+    product.name.length + priceLabel.length + 3 + suffix.length <= 65
+      ? `${product.name} (${priceLabel})${suffix}`
+      : product.name.length + suffix.length <= 65
+        ? `${product.name}${suffix}`
+        : `${product.name.slice(0, 62 - suffix.length).trim()}…${suffix}`;
+
   return {
-    title: `${product.name} (₹${product.price.toLocaleString("en-IN")}) | Vape Shop Noida`,
-    description: `Buy original ${product.name} at ₹${product.price.toLocaleString("en-IN")} in Noida. QR-verified genuine stock with 30-45 min free doorstep delivery & Instant UPI.`,
+    title: shortName,
+    description: `Buy original ${product.name} at ${priceLabel} in Noida. QR-verified genuine stock with 30-45 min free doorstep delivery & Instant UPI.`,
     keywords: [
       product.name,
       `${product.brand} Noida`,
@@ -45,7 +54,7 @@ export async function generateMetadata({ params }) {
       siteName: "Vape Shop in Noida",
       images: [
         {
-          url: product.image,
+          url: `${SITE_URL}${product.image}`,
           width: 800,
           height: 800,
           alt: product.alt,
@@ -58,7 +67,7 @@ export async function generateMetadata({ params }) {
       card: "summary_large_image",
       title: `${product.name} | Vape Shop in Noida`,
       description: `100% authentic ${product.name} with 30-45 mins free delivery in Noida. Instant UPI available.`,
-      images: [product.image],
+      images: [`${SITE_URL}${product.image}`],
     },
   };
 }
@@ -79,14 +88,21 @@ export default async function ProductDetailPage({ params }) {
     (p) => p.slug !== slug && p.brand !== product.brand && p.category !== product.category
   );
   const pool = [...sameCategory, ...otherProducts];
-  const offset = currentIdx >= 0 ? (currentIdx * 2) % Math.max(1, pool.length - 4) : 0;
-  const relatedProducts = pool.slice(offset, offset + 4);
+  const offset = currentIdx >= 0 ? (currentIdx * 3) % Math.max(1, pool.length - 8) : 0;
+  const relatedProducts = pool.slice(offset, offset + 8);
 
   // Schema.org Product JSON-LD (Fully Compliant with Google Merchant Listings)
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
+    url: `${SITE_URL}/products/${product.slug}`,
+    category:
+      product.category === "disposable"
+        ? "Disposable Vapes"
+        : product.category === "pods"
+          ? "Pod Systems & Vape Kits"
+          : "Nicotine Salt E-Liquids",
     image: `${SITE_URL}${product.image}`,
     description: product.description,
     sku: product.slug,
@@ -99,6 +115,8 @@ export default async function ProductDetailPage({ params }) {
       "@type": "AggregateRating",
       ratingValue: product.rating,
       reviewCount: product.reviewsCount,
+      bestRating: 5,
+      worstRating: 1,
     },
     review:
       product.reviews && product.reviews.length > 0
@@ -108,7 +126,6 @@ export default async function ProductDetailPage({ params }) {
               "@type": "Person",
               name: r.author || r.name || "Verified Customer",
             },
-            datePublished: "2025-01-15",
             reviewRating: {
               "@type": "Rating",
               ratingValue: r.rating || 5,
@@ -122,7 +139,6 @@ export default async function ProductDetailPage({ params }) {
       url: `${SITE_URL}/products/${product.slug}`,
       priceCurrency: "INR",
       price: product.price,
-      validFrom: "2025-01-01",
       priceValidUntil: "2027-12-31",
       itemCondition: "https://schema.org/NewCondition",
       availability: "https://schema.org/InStock",

@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect } from "react";
+import { createContext, useContext, useState, useEffect, useRef } from "react";
 import { getProductUrl } from "@/data/products";
 import { useContactNumber } from "@/context/ContactNumberContext";
 
@@ -10,31 +10,38 @@ export function CartProvider({ children }) {
   const { getWhatsAppUrl } = useContactNumber();
   const [cart, setCart] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
+  const hydratedRef = useRef(false);
 
-  // Load cart from localStorage on mount
+  // Load cart from localStorage after mount without triggering cascading sync setState
   useEffect(() => {
-    setMounted(true);
-    try {
-      const savedCart = localStorage.getItem("vape_shop_noida_cart");
-      if (savedCart) {
-        setCart(JSON.parse(savedCart));
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
+      hydratedRef.current = true;
+      try {
+        const savedCart = localStorage.getItem("vape_shop_noida_cart");
+        if (savedCart) {
+          setCart(JSON.parse(savedCart));
+        }
+      } catch {
+        // Fallback
       }
-    } catch {
-      // Fallback
-    }
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
   // Save to localStorage whenever cart changes
   useEffect(() => {
-    if (mounted) {
+    if (hydratedRef.current) {
       try {
         localStorage.setItem("vape_shop_noida_cart", JSON.stringify(cart));
       } catch {
         // Fallback
       }
     }
-  }, [cart, mounted]);
+  }, [cart]);
 
   // Add Item to Cart
   const addToCart = (product, quantity = 1, flavor = null) => {

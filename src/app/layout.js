@@ -70,7 +70,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "/herobanner/banner3.webp",
+        url: `${SITE_URL}/herobanner/banner3.webp`,
         width: 1600,
         height: 658,
         alt: "Vape Shop Noida - 30-45 Min Free Express Delivery",
@@ -82,7 +82,7 @@ export const metadata = {
     title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
     description:
       "Vape Shop Noida – Buy 100% original disposable vapes, Elf Bar, IGET, IQOS & pod kits with 30-min free doorstep delivery across Noida & NCR.",
-    images: ["/herobanner/banner3.webp"],
+    images: [`${SITE_URL}/herobanner/banner3.webp`],
   },
   other: {
     "geo.region": "IN-UP",
@@ -106,14 +106,6 @@ const globalSchema = {
         "Buy 100% genuine disposable vapes, pods and e-liquids in Noida with 30-45 mins free express delivery across Noida, Greater Noida, Ghaziabad, Delhi & Gurugram.",
       publisher: {
         "@id": `${SITE_URL}/#store`,
-      },
-      potentialAction: {
-        "@type": "SearchAction",
-        target: {
-          "@type": "EntryPoint",
-          urlTemplate: `${SITE_URL}/products?search={search_term_string}`,
-        },
-        "query-input": "required name=search_term_string",
       },
       inLanguage: "en-IN",
     },

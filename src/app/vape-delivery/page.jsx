@@ -9,7 +9,7 @@ import JsonLd from "@/components/seo/JsonLd";
 export const metadata = {
   title: "Vape Delivery Locations in Noida & NCR | Vape Shop Noida",
   description:
-    "Explore all 45+ Noida sectors & Delhi NCR locations served by Vape Shop Noida with 15-45 min free express doorstep delivery. Sector 18, 62, 76, 137, Greater Noida & more.",
+    "Explore all 43 Noida sectors & Delhi NCR locations served by Vape Shop Noida with 15-45 min free express delivery. Sector 18, 62, 76, 137 & Greater Noida.",
   keywords: [
     "vape shop noida locations",
     "vape delivery noida sectors",

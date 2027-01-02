@@ -294,6 +294,7 @@ export default function Navbar() {
                       href={`/products?search=${encodeURIComponent(
                         searchQuery.trim()
                       )}`}
+                      rel="nofollow"
                       onClick={handleSelectProduct}
                       className="block w-full py-2.5 px-4 bg-gray-50 hover:bg-[#325f98] hover:text-white text-center text-xs font-semibold text-[#325f98] transition-colors border-t border-gray-100 cursor-pointer"
                     >
@@ -472,6 +473,7 @@ export default function Navbar() {
                         href={`/products?search=${encodeURIComponent(
                           searchQuery.trim()
                         )}`}
+                        rel="nofollow"
                         onClick={handleSelectProduct}
                         className="block w-full py-2 px-3 bg-gray-50 hover:bg-[#325f98] hover:text-white text-center text-xs font-semibold text-[#325f98] transition-colors border-t border-gray-100"
                       >

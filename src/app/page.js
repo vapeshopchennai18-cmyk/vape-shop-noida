@@ -15,9 +15,9 @@ import { SITE_URL } from "@/data/siteConfig";
 import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = {
-  title: "Vape Shop Noida | 100% Original Vapes – 30-Min Delivery",
+  title: "Vape Shop Noida | Original Vapes – 30-Min Free Delivery",
   description:
-    "Best Vape Shop in Noida for 100% genuine disposable vapes (Elf Bar, Geek Bar, Lost Mary), IQOS TEREA & pods. 30-45 min free delivery & Instant UPI.",
+    "Vape Shop Noida (Sector 76): 100% original Elf Bar, IGET, Geek Bar, Lost Mary & IQOS TEREA. QR-verified stock, 30-min free delivery & Instant UPI.",
   keywords: [
     "vape shop noida",
     "vape shop in noida",
@@ -79,8 +79,8 @@ export default function Home() {
       {
         "@type": "ItemList",
         name: "Featured Vape Devices, Disposables, IQOS TEREA & Pods in Noida",
-        numberOfItems: products.length,
-        itemListElement: products.map((p, idx) => ({
+        numberOfItems: Math.min(16, products.length),
+        itemListElement: products.slice(0, 16).map((p, idx) => ({
           "@type": "ListItem",
           position: idx + 1,
           url: `${SITE_URL}/products/${p.slug}`,

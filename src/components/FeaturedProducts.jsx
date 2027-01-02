@@ -59,9 +59,9 @@ export default function FeaturedProducts() {
         </Link>
       </div>
 
-      {/* Product Cards Grid */}
+      {/* Product Cards Grid (Top 16 Bestsellers for Fast Mobile LCP; full 66 catalog on /products) */}
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-4">
-        {products.map((product) => {
+        {products.slice(0, 16).map((product) => {
           const qty = quantities[product.id] || 1;
           const isFavorited = isInWishlist(product.id);
           const directWhatsAppUrl = getWhatsAppUrl(
@@ -217,6 +217,36 @@ export default function FeaturedProducts() {
             </article>
           );
         })}
+      </div>
+
+      {/* High-Converting CTA Strip Below Featured Grid */}
+      <div className="mt-7 sm:mt-9 rounded-2xl bg-gray-50 border border-gray-200/80 p-4 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="text-center sm:text-left">
+          <p className="text-sm sm:text-base font-extrabold text-gray-900">
+            Showing Top 16 Bestsellers of {products.length} Original Devices
+          </p>
+          <p className="text-xs text-gray-600 mt-0.5">
+            Free 30–45 min delivery in Noida • Scratch QR verified • Instant UPI
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+          <Link
+            href="/products"
+            className="inline-flex items-center gap-1.5 bg-[#325f98] hover:bg-[#254977] text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full transition-colors"
+          >
+            <span>View All {products.length} Products</span>
+            <FiChevronRight className="w-4 h-4" />
+          </Link>
+          <a
+            href={getWhatsAppUrl("Hi Vape Shop Noida, please share today's live stock & best offer.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full transition-colors"
+          >
+            <FaWhatsapp className="w-4 h-4" />
+            <span>Order on WhatsApp</span>
+          </a>
+        </div>
       </div>
     </section>
   );

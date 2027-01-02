@@ -823,6 +823,37 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
           </div>
         </section>
       )}
+
+      {/* 9. Fast Delivery Zones & Collection Hubs (Internal Linking for Indexing) */}
+      <section className="site-section site-container border-t border-gray-100 pb-10">
+        <div className="bg-gray-50/70 rounded-2xl border border-gray-200/80 p-5 sm:p-6">
+          <h2 className="text-sm sm:text-base font-extrabold text-gray-900 mb-3">
+            Express 30-45 Min Delivery Zones for {product.name}
+          </h2>
+          <div className="flex flex-wrap gap-2 text-xs">
+            {[
+              { label: "Sector 76 Hub (15-20 Min)", href: "/vape-delivery/sector-76-noida" },
+              { label: "Sector 18 Atta Market", href: "/vape-delivery/sector-18-noida" },
+              { label: "Sector 62 Electronic City", href: "/vape-delivery/sector-62-noida" },
+              { label: "Sector 50 Central Noida", href: "/vape-delivery/sector-50-noida" },
+              { label: "Sector 137 Expressway", href: "/vape-delivery/sector-137-noida" },
+              { label: "Greater Noida", href: "/vape-delivery/greater-noida" },
+              { label: "Noida Extension", href: "/vape-delivery/noida-extension" },
+              { label: "Disposable Vapes Noida", href: "/vape-delivery/disposable-vape-noida" },
+              { label: "All 43 Delivery Locations", href: "/vape-delivery" },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white hover:bg-[#325f98] text-gray-700 hover:text-white border border-gray-200 hover:border-[#325f98] font-medium transition-colors"
+              >
+                <FiMapPin className="w-3 h-3 shrink-0" />
+                <span>{item.label}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

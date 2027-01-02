@@ -36,7 +36,7 @@ export const metadata = {
     siteName: "Vape Shop in Noida",
     images: [
       {
-        url: "/herobanner/banner3.webp",
+        url: `${SITE_URL}/herobanner/banner3.webp`,
         width: 1600,
         height: 658,
         alt: "Vape Shop Noida - Disposable Vapes, IQOS TEREA & Pod Systems",
@@ -50,7 +50,7 @@ export const metadata = {
     title: "All Vape Devices, IQOS TEREA & Disposables | Vape Shop in Noida",
     description:
       "Buy 100% genuine disposable vapes, IQOS TEREA & pod kits with free 30-45 mins express delivery in Noida.",
-    images: ["/herobanner/banner3.webp"],
+    images: [`${SITE_URL}/herobanner/banner3.webp`],
   },
 };
 

@@ -44,7 +44,7 @@ export const locations = [
     "name": "Sector 62 Noida",
     "title": "Vape Shop in Sector 62 Noida | 30-45 Min Free Delivery",
     "h1": "Vape Shop in Sector 62 Noida – Electronic City Express Delivery",
-    "metaDescription": "Best Vape Shop in Sector 62 Noida (Electronic City & IT Parks). 100% authentic disposable vapes delivered to your office or society in 30-45 mins with instant UPI.",
+    "metaDescription": "Vape Shop in Sector 62 Noida (Electronic City & IT Parks). 100% original disposable vapes delivered discreetly in 30–45 mins with instant UPI.",
     "keywords": [
       "vape shop in sector 62 noida",
       "vape shop sector 62 noida",
@@ -323,7 +323,7 @@ export const locations = [
     "name": "Gurugram (Cyber City & Golf Course Road)",
     "title": "Vape Shop in Gurugram | Fast Express Delivery & Instant UPI",
     "h1": "Vape Shop in Gurugram – Cyber City & Golf Course Road Delivery",
-    "metaDescription": "Authentic vape shop in Gurugram (Gurgaon). Buy 100% original Geek Bar, Elf Bar, Lost Mary with fast same-day doorstep delivery across DLF Cyber City & Golf Course Rd.",
+    "metaDescription": "Authentic vape shop in Gurugram. Buy original Geek Bar, Elf Bar & Lost Mary with fast same-day delivery across DLF Cyber City & Golf Course Rd.",
     "keywords": [
       "vape shop in gurugram",
       "vape shop gurgaon",
@@ -363,7 +363,7 @@ export const locations = [
     "name": "Sector 75 & 78 Noida",
     "title": "Vape Shop in Sector 75 Noida | 15-20 Min Free Delivery",
     "h1": "Vape Shop in Sector 75 & 78 Noida – Fastest Doorstep Delivery",
-    "metaDescription": "Order original vapes in Sector 75 & 78 Noida (Supertech Capetown, Apex Golf Avenue). 100% authentic Geek Bar, Elf Bar, Lost Mary with 15-20 min free delivery & instant UPI.",
+    "metaDescription": "Order original vapes in Sector 75 Noida (Supertech Capetown, Apex Golf Avenue). Genuine Geek Bar, Elf Bar & Lost Mary in 15–20 mins free via UPI.",
     "keywords": [
       "vape shop in sector 75 noida",
       "vape shop sector 75 noida",
@@ -442,7 +442,7 @@ export const locations = [
     "name": "Sector 15 Noida",
     "title": "Vape Shop in Sector 15 Noida | 30-40 Min Free Delivery",
     "h1": "Vape Shop in Sector 15 Noida – Metro & Delhi Border Express Delivery",
-    "metaDescription": "Buy original vapes in Sector 15 Noida near Metro station and Delhi border. 100% genuine Geek Bar, Elf Bar, Lost Mary delivered in 30-40 mins with free shipping & instant UPI.",
+    "metaDescription": "Buy original vapes in Sector 15 Noida near Metro station & Delhi border. Genuine Geek Bar, Elf Bar & Lost Mary in 30–40 mins free via UPI.",
     "keywords": [
       "vape shop in sector 15 noida",
       "vape shop sector 15 noida",
@@ -479,9 +479,9 @@ export const locations = [
   {
     "slug": "sector-16-noida",
     "name": "Sector 16 & Film City Noida",
-    "title": "Vape Shop in Sector 16 & Film City Noida | 30-35 Min Delivery",
+    "title": "Vape Shop Sector 16 & Film City Noida | 30-Min Delivery",
     "h1": "Vape Shop in Sector 16 & Film City Noida – Corporate Express Delivery",
-    "metaDescription": "Looking for authentic vape delivery in Sector 16 Noida or Film City (Sector 16A)? 100% authentic Geek Bar, Elf Bar, Lost Mary delivered in 30-35 mins with instant UPI.",
+    "metaDescription": "Authentic vape delivery in Sector 16 Noida & Film City (16A). Original Geek Bar, Elf Bar & Lost Mary delivered in 30–35 mins with instant UPI.",
     "keywords": [
       "vape shop in sector 16 noida",
       "vape shop sector 16 noida",
@@ -520,7 +520,7 @@ export const locations = [
     "name": "Sector 128 & Jaypee Wish Town",
     "title": "Vape Shop in Sector 128 Noida | 25-35 Min Free Delivery",
     "h1": "Vape Shop in Sector 128 & Jaypee Wish Town – Expressway Delivery",
-    "metaDescription": "Express vape delivery to Sector 128 Noida (Jaypee Wish Town & Kalpataru Vista). Authentic Geek Bar, Lost Mary, Elf Bar with 25-35 min free express delivery & instant UPI.",
+    "metaDescription": "Express vape delivery to Sector 128 Noida (Jaypee Wish Town, Kalpataru Vista). Genuine Geek Bar, Lost Mary & Elf Bar in 25–35 mins free via UPI.",
     "keywords": [
       "vape shop in sector 128 noida",
       "vape shop sector 128 noida",
@@ -559,7 +559,7 @@ export const locations = [
     "name": "Sector 142 & Advant Navis Noida",
     "title": "Vape Shop in Sector 142 Noida | 30-35 Min Free Delivery",
     "h1": "Vape Shop in Sector 142 Noida – Advant Navis Express Delivery",
-    "metaDescription": "Looking for vape delivery in Sector 142 Noida (Advant Navis Business Park)? Buy genuine Geek Bar, Elf Bar, Lost Mary with 30-35 min free doorstep delivery & instant UPI.",
+    "metaDescription": "Vape delivery in Sector 142 Noida (Advant Navis Business Park). Buy genuine Geek Bar, Elf Bar & Lost Mary in 30–35 mins free with instant UPI.",
     "keywords": [
       "vape shop in sector 142 noida",
       "vape shop sector 142 noida",
@@ -598,7 +598,7 @@ export const locations = [
     "name": "Noida Extension (Greater Noida West)",
     "title": "Vape Shop in Noida Extension | 35-45 Min Free Delivery",
     "h1": "Vape Shop in Noida Extension – Gaur City & Greater Noida West Delivery",
-    "metaDescription": "Best Vape Shop in Noida Extension (Greater Noida West & Gaur City 1 & 2). 100% authentic disposable vapes delivered to your society in 35-45 mins with instant UPI.",
+    "metaDescription": "Vape Shop in Noida Extension (Greater Noida West & Gaur City 1 & 2). Genuine disposable vapes delivered in 35–45 mins free with instant UPI.",
     "keywords": [
       "vape shop in noida extension",
       "vape shop noida extension",
@@ -637,7 +637,7 @@ export const locations = [
     "name": "Indirapuram & Vaishali Ghaziabad",
     "title": "Vape Shop in Indirapuram Ghaziabad | Express Delivery",
     "h1": "Vape Shop in Indirapuram & Vaishali – Rapid NCR Doorstep Delivery",
-    "metaDescription": "Buy authentic vapes in Indirapuram & Vaishali Ghaziabad (Shipra Mall & Ahinsa Khand). 100% genuine Geek Bar, Elf Bar, Lost Mary with fast NCR delivery & instant UPI.",
+    "metaDescription": "Buy authentic vapes in Indirapuram & Vaishali Ghaziabad (Shipra Mall, Ahinsa Khand). Original Geek Bar, Elf Bar & Lost Mary with fast NCR delivery.",
     "keywords": [
       "vape shop in indirapuram",
       "vape shop indirapuram ghaziabad",
@@ -754,7 +754,7 @@ export const locations = [
     "name": "Sector 63 Noida",
     "title": "Vape Shop in Sector 63 Noida | 30-40 Min Free Delivery",
     "h1": "Vape Shop in Sector 63 Noida – Electronic City & IT Park Delivery",
-    "metaDescription": "Best Vape Shop in Sector 63 Noida (H-Block, C-Block, Electronic City Metro). Genuine disposable vapes, pod kits & nic salts delivered in 30-40 mins free via UPI.",
+    "metaDescription": "Vape Shop in Sector 63 Noida (H-Block, C-Block, Electronic City Metro). Genuine disposable vapes, pod kits & nic salts in 30–40 mins free via UPI.",
     "keywords": [
       "vape shop in sector 63 noida",
       "vape shop sector 63 noida",
@@ -830,7 +830,7 @@ export const locations = [
     "name": "Sector 44 & Botanical Garden Noida",
     "title": "Vape Shop Sector 44 & Botanical Garden | 25-35 Min Delivery",
     "h1": "Vape Shop in Sector 44 & Botanical Garden Noida – Free Express Delivery",
-    "metaDescription": "Authentic vape shop in Sector 44, Sector 37 & Botanical Garden Noida. 100% original Elf Bar, IGET, Geek Bar & IQOS delivered in 25-35 mins free with instant UPI.",
+    "metaDescription": "Authentic vape shop in Sector 44, 37 & Botanical Garden Noida. Original Elf Bar, IGET, Geek Bar & IQOS delivered in 25–35 mins free via UPI.",
     "keywords": [
       "vape shop in sector 44 noida",
       "vape shop botanical garden noida",
@@ -866,7 +866,7 @@ export const locations = [
   {
     "slug": "sector-32-city-centre-noida",
     "name": "Sector 32 & Noida City Centre",
-    "title": "Vape Shop in Sector 32 & Noida City Centre | 25-30 Min Delivery",
+    "title": "Vape Shop Sector 32 City Centre Noida | 25-Min Delivery",
     "h1": "Vape Shop in Sector 32 & Noida City Centre – Logix Mall Express Delivery",
     "metaDescription": "Order original disposable vapes near Noida City Centre & Sector 32 (Logix City Centre Mall, Sector 34). Free 25-30 min doorstep delivery with scratch QR & UPI.",
     "keywords": [
@@ -904,7 +904,7 @@ export const locations = [
   {
     "slug": "sector-110-noida",
     "name": "Sector 110 & 100 Noida",
-    "title": "Vape Shop in Sector 110 & 100 Noida | 25-35 Min Free Delivery",
+    "title": "Vape Shop Sector 110 & 100 Noida | 30-Min Free Delivery",
     "h1": "Vape Shop in Sector 110, 100 & 105 Noida – Lotus Boulevard Delivery",
     "metaDescription": "Authentic vape shop in Sector 110, 100 & 105 Noida (Lotus Panache, Lotus Boulevard, 3C). 25-35 min free express delivery with scratch QR & instant UPI.",
     "keywords": [
@@ -942,7 +942,7 @@ export const locations = [
   {
     "slug": "sector-125-126-noida",
     "name": "Sector 125 & 126 Noida",
-    "title": "Vape Shop in Sector 125 & 126 Noida | 25-35 Min Free Delivery",
+    "title": "Vape Shop Sector 125 & 126 Noida | 30-Min Free Delivery",
     "h1": "Vape Shop in Sector 125 & 126 Noida – Amity & Expressway Delivery",
     "metaDescription": "Order original vapes in Sector 125 & 126 Noida near Amity University, HCL & Raheja Mindspace. Free 25-35 min discreet delivery with scratch QR & instant UPI.",
     "keywords": [
@@ -1020,7 +1020,7 @@ export const locations = [
     "name": "Sector 150 Noida",
     "title": "Vape Shop in Sector 150 Noida | 35-45 Min Free Delivery",
     "h1": "Vape Shop in Sector 150 Noida – ATS, Tata Eureka & Ace Parkway Delivery",
-    "metaDescription": "Express vape delivery in Sector 150 Noida (ATS Pristine, Tata Eureka Park, Ace Parkway, Samridhi Luxuriya). 100% genuine vapes in 35-45 mins free with instant UPI.",
+    "metaDescription": "Express vape delivery in Sector 150 Noida (ATS Pristine, Tata Eureka Park, Ace Parkway). Original vapes delivered in 35–45 mins free via UPI.",
     "keywords": [
       "vape shop in sector 150 noida",
       "vape shop sector 150 noida",
@@ -1058,7 +1058,7 @@ export const locations = [
     "name": "Sector 93 & 93A/B Noida",
     "title": "Vape Shop in Sector 93 Noida | 25-35 Min Free Delivery",
     "h1": "Vape Shop in Sector 93 Noida – Eldeco Utopia & ATS Village Delivery",
-    "metaDescription": "Fast vape shop in Sector 93, 93A & 93B Noida (Eldeco Utopia, ATS Village, Parsvnath Prestige, Omaxe Forest). 100% original vapes in 25-35 mins free with instant UPI.",
+    "metaDescription": "Fast vape shop in Sector 93, 93A & 93B Noida (Eldeco Utopia, ATS Village, Omaxe Forest). Original vapes delivered in 25–35 mins free via UPI.",
     "keywords": [
       "vape shop in sector 93 noida",
       "vape shop sector 93 noida",
@@ -1097,7 +1097,7 @@ export const locations = [
     "name": "Sector 144 Noida",
     "title": "Vape Shop in Sector 144 Noida | 30-40 Min Free Delivery",
     "h1": "Vape Shop in Sector 144 Noida – Gulshan Botnia & Expressway Delivery",
-    "metaDescription": "Order authentic disposable vapes in Sector 144 Noida near Aqua Line Metro & Gulshan Botnia. 30-40 min free express doorstep delivery with scratch QR & instant UPI.",
+    "metaDescription": "Order authentic disposable vapes in Sector 144 Noida near Aqua Line Metro & Gulshan Botnia. 30–40 min free delivery with scratch QR & UPI.",
     "keywords": [
       "vape shop in sector 144 noida",
       "vape shop sector 144 noida",
@@ -1133,9 +1133,9 @@ export const locations = [
   {
     "slug": "sector-120-121-122-noida",
     "name": "Sector 120, 121 & 122 Noida",
-    "title": "Vape Shop in Sector 120, 121 & 122 Noida | 20-25 Min Delivery",
+    "title": "Vape Shop Sector 120, 121 & 122 Noida | 25-Min Delivery",
     "h1": "Vape Shop in Sector 120, 121 & 122 Noida – Cleo County & Zodiac Delivery",
-    "metaDescription": "Fastest vape shop in Sector 120, 121 & 122 Noida (Cleo County, Amrapali Zodiac, Prateek Laurel, RG Residency). 20-25 min free doorstep delivery with instant UPI.",
+    "metaDescription": "Fast vape shop in Sector 120, 121 & 122 Noida (Cleo County, Amrapali Zodiac, Prateek Laurel). 20–25 min free delivery with instant UPI.",
     "keywords": [
       "vape shop in sector 120 noida",
       "vape shop in sector 121 noida",
@@ -1362,7 +1362,7 @@ export const locations = [
   {
     "slug": "sector-37-noida",
     "name": "Sector 37 & Botanical Garden Noida",
-    "title": "Vape Shop in Sector 37 Noida (Botanical Garden) | 25 Min Free Delivery",
+    "title": "Vape Shop Sector 37 Botanical Garden | 25-Min Delivery",
     "h1": "Vape Shop in Sector 37 Noida – Botanical Garden Express Delivery",
     "metaDescription": "Order 100% genuine vapes & IQOS TEREA in Sector 37 Noida & Botanical Garden Metro. 25-30 min free doorstep delivery with instant UPI.",
     "keywords": [
@@ -1389,147 +1389,6 @@ export const locations = [
       {
         "q": "Are IQOS TEREA and Elf Bar 40K available in Sector 37?",
         "a": "Yes, our complete catalog including IQOS TEREA and Elf Bar Trio 40000 is available for instant delivery."
-      }
-    ]
-  },
-  {
-    "slug": "sector-44-noida",
-    "name": "Sector 44 & Golf Course Noida",
-    "title": "Vape Shop in Sector 44 Noida | 25 Min Free Express Delivery",
-    "h1": "Vape Shop in Sector 44 Noida – Golf Course & Amity Expressway Hub",
-    "metaDescription": "Best Vape Shop in Sector 44 Noida near Golf Course & Amity University. Authentic disposable vapes & IQOS TEREA delivered in 25 mins.",
-    "keywords": [
-      "vape shop in sector 44 noida",
-      "vape delivery sector 44 noida",
-      "vape shop near golf course noida",
-      "vape delivery amity university noida",
-      "smoke shop sector 44 noida"
-    ],
-    "deliveryTime": "25 Mins",
-    "subtext": "Golf Course Metro & Luxury Residential Belt",
-    "landmarks": [
-      "Noida Golf Course Metro Station",
-      "Pearl Gateway Tower",
-      "Amity International School Sector 44",
-      "Assotech Celeste Towers"
-    ],
-    "intro": "Serving Sector 44 luxury residences, Golf Course vicinity, and nearby Amity belt with discreet 25-minute free express delivery. Every product is 100% genuine with manufacturer QR authentication.",
-    "faqs": [
-      {
-        "q": "Do you deliver discreetly to Sector 44 societies and towers?",
-        "a": "Yes, every order arrives in plain unmarked packaging within 25 minutes."
-      }
-    ]
-  },
-  {
-    "slug": "sector-52-noida",
-    "name": "Sector 52 & Sector 51 Noida",
-    "title": "Vape Shop in Sector 52 & 51 Noida | 20 Min Free Delivery",
-    "h1": "Vape Shop in Sector 52 & 51 Noida – Aqua/Blue Line Metro Hub",
-    "metaDescription": "Buy authentic vapes & IQOS TEREA in Sector 52 & Sector 51 Noida. Superfast 20 min free doorstep delivery near Sector 52 Metro Station.",
-    "keywords": [
-      "vape shop in sector 52 noida",
-      "vape shop in sector 51 noida",
-      "vape delivery sector 52 metro noida",
-      "smoke shop near me sector 51 52 noida"
-    ],
-    "deliveryTime": "20 Mins",
-    "subtext": "Sector 52 Metro Interchange & Kendriya Vihar",
-    "landmarks": [
-      "Sector 52 Metro Station (Blue Line)",
-      "Sector 51 Metro Station (Aqua Line)",
-      "Kendriya Vihar Sector 51",
-      "Hoshiarpur & Sector 52 Market"
-    ],
-    "intro": "Just minutes away from our Sector 76 hub, Sector 51 and Sector 52 enjoy rapid 20-minute free doorstep delivery. Order Elf Bar, Geek Bar, Crown Bar, and IQOS TEREA with instant UPI.",
-    "faqs": [
-      {
-        "q": "How long does delivery take to Sector 51 and Sector 52 Noida?",
-        "a": "Our riders reach Sector 51 and 52 in approximately 15 to 20 minutes."
-      }
-    ]
-  },
-  {
-    "slug": "sector-77-noida",
-    "name": "Sector 77 Noida",
-    "title": "Vape Shop in Sector 77 Noida (Prateek Wisteria) | 15 Min Delivery",
-    "h1": "Vape Shop in Sector 77 Noida – Prateek Wisteria & Express Hub",
-    "metaDescription": "15 min free vape delivery in Sector 77 Noida (Prateek Wisteria, Civitech Sampriti, Express Zenith). 100% genuine vapes & IQOS TEREA.",
-    "keywords": [
-      "vape shop in sector 77 noida",
-      "vape delivery prateek wisteria",
-      "vape shop near civitech sampriti",
-      "smoke shop sector 77 noida"
-    ],
-    "deliveryTime": "15 Mins",
-    "subtext": "Prateek Wisteria, Civitech Sampriti & Express Zenith",
-    "landmarks": [
-      "Prateek Wisteria Sector 77",
-      "Civitech Sampriti",
-      "Express Zenith Sector 77",
-      "Grihapravesh Society"
-    ],
-    "intro": "Sector 77 borders our Sector 76 store, giving Prateek Wisteria, Civitech Sampriti, and Express Zenith residents instant 15-minute free delivery.",
-    "faqs": [
-      {
-        "q": "Do you deliver inside Prateek Wisteria and Civitech Sampriti?",
-        "a": "Yes, we deliver right to your society gate or tower within 15 minutes."
-      }
-    ]
-  },
-  {
-    "slug": "sector-78-noida",
-    "name": "Sector 78 Noida",
-    "title": "Vape Shop in Sector 78 Noida (Mahagun Moderne) | 15 Min Delivery",
-    "h1": "Vape Shop in Sector 78 Noida – Mahagun Moderne & Hyde Park Hub",
-    "metaDescription": "Order genuine vapes & IQOS TEREA in Sector 78 Noida (Mahagun Moderne, Nimbus Hyde Park, Antriksh Golf View). 15 min free delivery.",
-    "keywords": [
-      "vape shop in sector 78 noida",
-      "vape delivery mahagun moderne",
-      "vape shop hyde park sector 78",
-      "smoke shop sector 78 noida"
-    ],
-    "deliveryTime": "15 Mins",
-    "subtext": "Mahagun Moderne, Hyde Park & Aditya Urban Casa",
-    "landmarks": [
-      "Mahagun Moderne Sector 78",
-      "Nimbus The Hyde Park",
-      "Antriksh Golf View",
-      "Aditya Urban Casa"
-    ],
-    "intro": "Enjoy 15-minute free doorstep delivery in Sector 78 Noida across Mahagun Moderne, Hyde Park, and Aditya Urban Casa with 100% authentic factory-sealed stock.",
-    "faqs": [
-      {
-        "q": "How fast can I get a vape delivered in Mahagun Moderne Sector 78?",
-        "a": "Within 15 minutes of confirming your order on WhatsApp."
-      }
-    ]
-  },
-  {
-    "slug": "sector-120-noida",
-    "name": "Sector 120 & 121 Noida",
-    "title": "Vape Shop in Sector 120 & 121 Noida (Cleo County) | 20-25 Min Delivery",
-    "h1": "Vape Shop in Sector 120 & 121 Noida – Cleo County & Prateek Laurel Hub",
-    "metaDescription": "Buy authentic vapes & IQOS TEREA in Sector 120 & 121 Noida (ABA Cleo County, Prateek Laurel, Amrapali Zodiac). 20-25 min free delivery.",
-    "keywords": [
-      "vape shop in sector 120 noida",
-      "vape shop in sector 121 noida",
-      "vape delivery cleo county noida",
-      "smoke shop near prateek laurel"
-    ],
-    "deliveryTime": "20-25 Mins",
-    "subtext": "Cleo County, Prateek Laurel & Amrapali Zodiac",
-    "landmarks": [
-      "ABA Cleo County Sector 121",
-      "Prateek Laurel Sector 120",
-      "Amrapali Zodiac Sector 120",
-      "RG Residency"
-    ],
-    "intro": "Serving Sector 120 and Sector 121 high-rise societies including Cleo County, Prateek Laurel, and Amrapali Zodiac with 20-25 minute free express delivery.",
-    "faqs": [
-      {
-        "q": "Do you deliver to Cleo County Sector 121 Noida?",
-        "a": "Yes, we deliver to Cleo County and all Sector 120/121 societies in 20-25 minutes."
       }
     ]
   },
@@ -1569,7 +1428,7 @@ export const locations = [
   {
     "slug": "vape-home-delivery-noida",
     "name": "Vape Home Delivery Noida",
-    "title": "Vape Home Delivery in Noida | 30-45 Min Free Discreet Shipping",
+    "title": "Vape Home Delivery Noida | 30-45 Min Discreet Shipping",
     "h1": "Vape Home Delivery in Noida – Free, Fast & 100% Discreet",
     "metaDescription": "Get 100% discreet vape home delivery in Noida in 30-45 minutes. Plain unmarked packaging, authentic QR-verified vapes & instant UPI payment.",
     "keywords": [
@@ -1602,7 +1461,7 @@ export const locations = [
   {
     "slug": "iqos-terea-noida",
     "name": "IQOS TEREA Noida",
-    "title": "Buy IQOS TEREA in Noida | All Flavors Original Carton Delivery",
+    "title": "Buy IQOS TEREA Noida | Original Cartons 30-Min Delivery",
     "h1": "IQOS TEREA Sticks in Noida – Amber, Bronze, Purple Wave & Sun Pearl",
     "metaDescription": "Buy 100% original IQOS TEREA cartons in Noida (Amber, Bronze, Purple Wave, Silver, Turquoise, Sun Pearl, Yellow, Zing Wave, Summer Wave). 30 min free delivery.",
     "keywords": [
@@ -1664,7 +1523,7 @@ export const locations = [
   {
     "slug": "disposable-vape-noida",
     "name": "Disposable Vape Noida",
-    "title": "Disposable Vape in Noida | 15K to 80K Puffs Free Express Delivery",
+    "title": "Disposable Vape Noida | 15K–80K Puffs Express Delivery",
     "h1": "Disposable Vapes in Noida – 15,000 to 80,000 Puffs Ready Stock",
     "metaDescription": "Shop high-puff disposable vapes in Noida: Geek Bar 80K, Lost Mary 70K, Crown Bar 60K, Elf Bar Trio 40K & IGET 50K. 30-45 min free doorstep delivery.",
     "keywords": [

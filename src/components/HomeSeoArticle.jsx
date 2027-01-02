@@ -22,52 +22,24 @@ export default function HomeSeoArticle() {
   ];
 
   const sectorKeywords = [
-    { label: "Vape Shop Noida", href: "/" },
-    { label: "All Disposable Vapes & Pod Kits", href: "/products" },
-    { label: "All Noida Delivery Areas", href: "/vape-delivery" },
-    { label: "Disposable Vapes Noida", href: "/products?category=disposable" },
-    { label: "Vape Near Me Noida", href: "/vape-delivery/vape-shop-near-me-noida" },
-    { label: "Vape Home Delivery Noida", href: "/vape-delivery/vape-home-delivery-noida" },
-    { label: "IQOS TEREA Noida", href: "/vape-delivery/iqos-terea-noida" },
-    { label: "Elf Bar Vape Noida", href: "/vape-delivery/elf-bar-vape-noida" },
-    { label: "IGET Vape Noida", href: "/vape-delivery/iget-vape-noida" },
-    { label: "Disposable Vape Noida", href: "/vape-delivery/disposable-vape-noida" },
-    { label: "Late Night Vape Noida", href: "/vape-delivery/night-vape-delivery-noida" },
-    { label: "Sector 12 & 22 Noida", href: "/vape-delivery/sector-12-22-noida" },
-    { label: "Sector 15 Noida", href: "/vape-delivery/sector-15-noida" },
-    { label: "Sector 16 Film City", href: "/vape-delivery/sector-16-noida" },
-    { label: "Sector 18 Noida", href: "/vape-delivery/sector-18-noida" },
-    { label: "Sector 27 & 29 Noida", href: "/vape-delivery/sector-27-29-noida" },
-    { label: "Sector 32 & 34 Noida", href: "/vape-delivery/sector-32-city-centre-noida" },
-    { label: "Sector 41 & 49 Noida", href: "/vape-delivery/sector-41-noida" },
-    { label: "Sector 44 Botanical Garden", href: "/vape-delivery/sector-44-botanical-garden" },
+    { label: "All 43 Noida & NCR Delivery Areas", href: "/vape-delivery" },
+    { label: "Sector 76 Hub", href: "/vape-delivery/sector-76-noida" },
+    { label: "Sector 18 Atta Market", href: "/vape-delivery/sector-18-noida" },
     { label: "Sector 50 Noida", href: "/vape-delivery/sector-50-noida" },
-    { label: "Sector 51 & 52 Noida", href: "/vape-delivery/sector-51-52-noida" },
-    { label: "Sector 62 Noida", href: "/vape-delivery/sector-62-noida" },
-    { label: "Sector 63 Noida", href: "/vape-delivery/sector-63-noida" },
-    { label: "Sector 74 Noida", href: "/vape-delivery/sector-74-noida" },
+    { label: "Sector 62 Electronic City", href: "/vape-delivery/sector-62-noida" },
     { label: "Sector 75 Noida", href: "/vape-delivery/sector-75-noida" },
-    { label: "Sector 76 Noida", href: "/vape-delivery/sector-76-noida" },
-    { label: "Sector 77 & 78 Noida", href: "/vape-delivery/sector-77-78-noida" },
-    { label: "Sector 93 Noida", href: "/vape-delivery/sector-93-noida" },
     { label: "Sector 104 Noida", href: "/vape-delivery/sector-104-noida" },
-    { label: "Sector 110 & 100 Noida", href: "/vape-delivery/sector-110-noida" },
-    { label: "Sector 120, 121 & 122", href: "/vape-delivery/sector-120-121-122-noida" },
-    { label: "Sector 125 & 126 Noida", href: "/vape-delivery/sector-125-126-noida" },
-    { label: "Sector 128 Noida", href: "/vape-delivery/sector-128-noida" },
-    { label: "Sector 135 Noida", href: "/vape-delivery/sector-135-noida" },
-    { label: "Sector 137 Noida", href: "/vape-delivery/sector-137-noida" },
-    { label: "Sector 142 Noida", href: "/vape-delivery/sector-142-noida" },
-    { label: "Sector 144 Noida", href: "/vape-delivery/sector-144-noida" },
+    { label: "Sector 128 Wish Town", href: "/vape-delivery/sector-128-noida" },
+    { label: "Sector 137 Expressway", href: "/vape-delivery/sector-137-noida" },
     { label: "Sector 150 Noida", href: "/vape-delivery/sector-150-noida" },
-    { label: "Noida Expressway", href: "/vape-delivery/noida-expressway" },
     { label: "Greater Noida", href: "/vape-delivery/greater-noida" },
     { label: "Noida Extension", href: "/vape-delivery/noida-extension" },
-    { label: "Indirapuram", href: "/vape-delivery/indirapuram-ghaziabad" },
-    { label: "Vaishali & Vasundhara", href: "/vape-delivery/vaishali-vasundhara-ghaziabad" },
-    { label: "Ghaziabad", href: "/vape-delivery/ghaziabad" },
+    { label: "Indirapuram & Ghaziabad", href: "/vape-delivery/ghaziabad" },
     { label: "Delhi NCR", href: "/vape-delivery/delhi-ncr" },
-    { label: "Gurugram", href: "/vape-delivery/gurugram" },
+    { label: "Disposable Vapes", href: "/vape-delivery/disposable-vape-noida" },
+    { label: "IQOS TEREA", href: "/vape-delivery/iqos-terea-noida" },
+    { label: "Elf Bar", href: "/vape-delivery/elf-bar-vape-noida" },
+    { label: "IGET Vapes", href: "/vape-delivery/iget-vape-noida" },
   ];
 
   return (
@@ -213,7 +185,7 @@ export default function HomeSeoArticle() {
         {/* Section 4B: Why Vape Shop Noida Outperforms Standard Online Stores */}
         <section className="mt-8 space-y-3 text-sm sm:text-base text-gray-700 leading-relaxed">
           <h3 className="text-lg sm:text-xl font-bold text-gray-900 tracking-tight">
-            Why Vape Shop Noida Is Ranked #1 for Express Delivery in Noida
+            Vape Shop Noida vs. Standard Online Courier Stores
           </h3>
           <p className="text-xs sm:text-sm text-gray-600">
             Unlike generic multi-day courier websites, <strong>Vape Shop in Noida</strong> dispatches directly from our verified Sector 76 Amarpali Silicon City hub with 66+ live products including <Link href="/vape-delivery/iqos-terea-noida" className="text-[#325f98] font-semibold hover:underline">IQOS TEREA</Link>, <Link href="/vape-delivery/elf-bar-vape-noida" className="text-[#325f98] font-semibold hover:underline">Elf Bar Trio 40K &amp; Moonnight 70K</Link>, Geek Bar 80K, and Crown Bar 60K.
@@ -245,7 +217,7 @@ export default function HomeSeoArticle() {
                 </tr>
                 <tr>
                   <td className="px-4 py-2.5 font-semibold text-gray-900">Local Sector Coverage</td>
-                  <td className="px-4 py-2.5 font-semibold text-gray-800">47 Dedicated Noida &amp; NCR Hubs</td>
+                  <td className="px-4 py-2.5 font-semibold text-gray-800">43 Dedicated Noida &amp; NCR Hubs</td>
                   <td className="px-4 py-2.5 text-gray-500">Generic City-Level Pages</td>
                 </tr>
                 <tr>

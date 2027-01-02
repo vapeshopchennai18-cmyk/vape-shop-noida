@@ -1,14 +1,15 @@
 import { products } from "@/data/products";
 import { locations } from "@/data/locations";
+import { guides } from "@/data/guides";
 import { SITE_URL } from "@/data/siteConfig";
 
 export const dynamic = "force-static";
 
 export default function sitemap() {
   const baseUrl = SITE_URL;
-  const now = new Date("2026-12-31T00:00:00.000Z");
+  const now = new Date("2027-01-02T00:00:00.000Z");
 
-  // 1. Core Primary Static Pages
+  // 1. Core Primary Indexable Static Pages (legal pages are noindex and excluded from sitemap)
   const staticRoutes = [
     {
       url: baseUrl,
@@ -29,6 +30,12 @@ export default function sitemap() {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/guides`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/contact`,
       lastModified: now,
       changeFrequency: "weekly",
@@ -39,24 +46,6 @@ export default function sitemap() {
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/terms`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.4,
-    },
-    {
-      url: `${baseUrl}/privacy-policy`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.4,
-    },
-    {
-      url: `${baseUrl}/disclaimer`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.4,
     },
   ];
 
@@ -77,5 +66,13 @@ export default function sitemap() {
     images: [`${baseUrl}${encodeURI(product.image)}`],
   }));
 
-  return [...staticRoutes, ...locationRoutes, ...productRoutes];
+  // 4. Informational Buyer Guides
+  const guideRoutes = guides.map((guide) => ({
+    url: `${baseUrl}/guides/${guide.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  return [...staticRoutes, ...locationRoutes, ...productRoutes, ...guideRoutes];
 }

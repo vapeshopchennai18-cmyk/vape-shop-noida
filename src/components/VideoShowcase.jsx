@@ -63,7 +63,7 @@ export default function VideoShowcase() {
           <div className="lg:col-span-7">
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-gray-200/90 shadow-md bg-slate-950 aspect-[1448/1086] group">
               <Image
-                src="/vapes-in-noida.png"
+                src="/vapes-in-noida.webp"
                 alt="Vape Shop Noida & Vape Shop in Noida - 100% Genuine Scratch QR Verification"
                 fill
                 sizes="(max-width: 1024px) 100vw, 680px"

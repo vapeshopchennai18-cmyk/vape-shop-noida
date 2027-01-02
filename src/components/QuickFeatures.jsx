@@ -40,7 +40,7 @@ export default function QuickFeatures() {
       id: 4,
       badge: "TOP TRENDING",
       title: "Disposable Vapes",
-      href: "/products?category=disposable",
+      href: "/vape-delivery/disposable-vape-noida",
       icon: FiTrendingUp,
       iconBg: "bg-indigo-50 text-indigo-600",
       isExternal: false,

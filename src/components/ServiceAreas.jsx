@@ -42,7 +42,7 @@ export default function ServiceAreas() {
     },
     {
       name: "Sector 51 & 52 Metro Hub",
-      slug: "sector-52-noida",
+      slug: "sector-51-52-noida",
       subtext: "Blue/Aqua Line Metro & Kendriya Vihar",
       badge: "20 Mins",
       badgeStyle: "bg-emerald-50 text-emerald-700 border border-emerald-200/60",
@@ -56,7 +56,7 @@ export default function ServiceAreas() {
     },
     {
       name: "Sector 120 & 121 Cleo County",
-      slug: "sector-120-noida",
+      slug: "sector-120-121-122-noida",
       subtext: "Cleo County, Prateek Laurel & Zodiac",
       badge: "20-25 Mins",
       badgeStyle: "bg-emerald-50 text-emerald-700 border border-emerald-200/60",
@@ -201,7 +201,7 @@ export default function ServiceAreas() {
             href="/vape-delivery"
             className="inline-flex items-center gap-1 text-[#325f98] font-bold hover:underline"
           >
-            <span>View All 35+ Noida &amp; NCR Locations</span>
+            <span>View All 43 Noida &amp; NCR Locations</span>
             <FiArrowRight className="w-3.5 h-3.5" />
           </Link>
           <span className="hidden sm:inline text-gray-300">•</span>

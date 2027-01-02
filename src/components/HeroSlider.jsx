@@ -74,25 +74,25 @@ export default function HeroSlider() {
     }
   };
 
+  const stopAutoSlide = useCallback(() => {
+    if (timerRef.current) {
+      clearInterval(timerRef.current);
+      timerRef.current = null;
+    }
+  }, []);
+
   // Auto-slide every 5 seconds
   const startAutoSlide = useCallback(() => {
     stopAutoSlide();
     timerRef.current = setInterval(() => {
       nextSlide();
     }, 5000);
-  }, [nextSlide]);
-
-  const stopAutoSlide = () => {
-    if (timerRef.current) {
-      clearInterval(timerRef.current);
-      timerRef.current = null;
-    }
-  };
+  }, [nextSlide, stopAutoSlide]);
 
   useEffect(() => {
     startAutoSlide();
     return () => stopAutoSlide();
-  }, [startAutoSlide]);
+  }, [startAutoSlide, stopAutoSlide]);
 
   // Mobile Touch Swipe Handling
   const handleTouchStart = (e) => {

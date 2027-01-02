@@ -62,7 +62,7 @@ const topKeywords = [
   { label: "Lost Mary 70K Noida", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
   { label: "Yuoto Digi 15000 Noida", href: "/products/yuoto-digi-15000-disposable-vape" },
   { label: "Elf Bar BC5000 Noida", href: "/products/ebcreate-bc5000-disposable-pod-device" },
-  { label: "All Disposable Vapes Noida", href: "/products?category=disposable" },
+  { label: "All Disposable Vapes Noida", href: "/vape-delivery/disposable-vape-noida" },
   { label: "All Noida Delivery Areas", href: "/vape-delivery" },
 ];
 

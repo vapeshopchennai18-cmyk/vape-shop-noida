@@ -8,11 +8,12 @@ export default function robots() {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/"],
+        disallow: ["/api/", "/*?search=", "/products?search="],
       },
       {
         userAgent: "Googlebot",
         allow: "/",
+        disallow: ["/api/", "/*?search=", "/products?search="],
       },
       {
         userAgent: "Googlebot-Image",

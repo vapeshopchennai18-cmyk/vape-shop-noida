@@ -7,10 +7,10 @@ export default function SeoIntro() {
   const whatsappText = "Hi Vape Shop Noida, I want to order vapes in Noida.";
 
   const trendingCategories = [
-    { name: "Disposable Vapes", count: "5000+ Puffs", href: "/products?category=disposable" },
-    { name: "Pod Systems & Kits", count: "Refillable", href: "/products?category=pods" },
-    { name: "Nic Salts & E-Liquids", count: "Top Flavors", href: "/products?category=eliquids" },
-    { name: "IQOS TEREA Sticks", count: "All Flavors", href: "/products?brand=IQOS" },
+    { name: "Disposable Vapes", count: "15K–80K Puffs", href: "/vape-delivery/disposable-vape-noida" },
+    { name: "Elf Bar Series", count: "Raya & Ice King", href: "/vape-delivery/elf-bar-vape-noida" },
+    { name: "IGET Vapes", count: "Move 50K & B5000", href: "/vape-delivery/iget-vape-noida" },
+    { name: "IQOS TEREA Sticks", count: "All Flavors", href: "/vape-delivery/iqos-terea-noida" },
   ];
 
   const bentoFeatures = [

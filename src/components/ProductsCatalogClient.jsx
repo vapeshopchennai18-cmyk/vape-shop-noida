@@ -76,20 +76,6 @@ export default function ProductsCatalogClient() {
     if (nextBrand) setSelectedBrand(nextBrand);
   }, []);
 
-  useEffect(() => {
-    if (urlCategory) {
-      setSelectedCategory(
-        urlCategory === "nic-salts" ? "eliquids" : urlCategory === "coils" ? "pods" : urlCategory
-      );
-    }
-  }, [urlCategory]);
-
-  useEffect(() => {
-    if (urlBrand) {
-      setSelectedBrand(urlBrand);
-    }
-  }, [urlBrand]);
-
   // Handle click outside to close custom sort dropdown
   useEffect(() => {
     function handleClickOutside(event) {
@@ -150,7 +136,6 @@ export default function ProductsCatalogClient() {
     "Voopoo",
     "Vaporesso",
     "Uwell",
-    "IQOS",
   ];
 
   // Filtering & Sorting
@@ -678,7 +663,7 @@ export default function ProductsCatalogClient() {
           {/* Wishlist */}
           <button
             type="button"
-            onClick={() => toggleWishlist(product.id)}
+            onClick={() => toggleWishlist(product)}
             aria-label={isFavorited ? "Remove from wishlist" : "Add to wishlist"}
             className="absolute top-2 right-2 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/95 backdrop-blur-xs flex items-center justify-center text-gray-500 hover:text-red-500 shadow-sm transition-all duration-150 z-10 cursor-pointer"
           >

@@ -20,22 +20,16 @@ export default function SeoLegalInfo() {
   ];
 
   const trendingSearches = [
+    { label: "All 66 Products", href: "/products" },
+    { label: "Disposable Vapes Guide", href: "/guides/best-disposable-vapes-noida" },
     { label: "Geek Bar Burj 80K", href: "/products/geek-bar-burj-80000-disposable-vape" },
-    { label: "Yuoto Digi 15000", href: "/products/yuoto-digi-15000-disposable-vape" },
-    { label: "Crown Bar 40K MegaMax", href: "/products/crown-bar-40k-megamax-disposable-vape" },
     { label: "Lost Mary 70K Fullview", href: "/products/lost-mary-mega-fullview-70000-disposable-vape" },
-    { label: "Elf Bar BC5000", href: "/products/ebcreate-bc5000-disposable-pod-device" },
-    { label: "Voopoo Drag H40 Pro", href: "/products/voopoo-drag-h40-pro-pod-mod-kit" },
-    { label: "Vaporesso XROS 5", href: "/products/vaporesso-xros-5-pod-kit" },
-    { label: "Uwell Caliburn A2", href: "/products/uwell-caliburn-a2-pod-system" },
-    { label: "IGET Move 50000", href: "/products/iget-move-b50000-disposable-vape" },
-    { label: "Nasty Juice Nic Salt", href: "/products/nasty-juice-nic-salt-series-30ml" },
-    { label: "Vape Delivery Sector 18", href: "/vape-delivery/sector-18-noida" },
-    { label: "Sector 62 Electronic City", href: "/vape-delivery/sector-62-noida" },
-    { label: "Sector 137 Expressway", href: "/vape-delivery/sector-137-noida" },
-    { label: "Atta Market Vape Delivery", href: "/vape-delivery/sector-18-noida" },
-    { label: "Sector 76 Silicon City", href: "/vape-delivery/sector-76-noida" },
-    { label: "All Noida Delivery Sectors", href: "/vape-delivery" },
+    { label: "IGET Move 50K", href: "/products/iget-move-b50000-blueberry-raspberry-ice" },
+    { label: "ELFBAR Ice King 40K", href: "/products/elfbar-ice-king-40k-puffs-blue-razz-miami-mint" },
+    { label: "IQOS TEREA Guide", href: "/guides/iqos-terea-flavors-guide-noida" },
+    { label: "Sector 76 Hub", href: "/vape-delivery/sector-76-noida" },
+    { label: "Sector 18 Delivery", href: "/vape-delivery/sector-18-noida" },
+    { label: "All 43 Delivery Sectors", href: "/vape-delivery" },
   ];
 
   return (

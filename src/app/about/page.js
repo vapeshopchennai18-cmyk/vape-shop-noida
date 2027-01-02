@@ -110,7 +110,7 @@ export default function AboutPage() {
     {
       icon: FiUsers,
       iconColor: "text-indigo-600 bg-indigo-50 border-indigo-100",
-      value: "48+ Zones",
+      value: "43 Zones",
       label: "Noida & NCR Coverage",
       subtext: "Sector 76 hub & express corridors",
     },
@@ -121,19 +121,19 @@ export default function AboutPage() {
       name: "Disposable Vapes",
       desc: "5,000 to 80,000 puff high-capacity devices with dual mesh coils & smart displays.",
       brands: "Geek Bar, Lost Mary, Yuoto, Elf Bar, Crown Bar, IGET",
-      link: "/products?category=disposable",
+      link: "/vape-delivery/disposable-vape-noida",
     },
     {
       name: "Refillable Pod Kits",
       desc: "Ultra-compact MTL & RDL pod mod devices for rich flavor delivery and long battery life.",
       brands: "Voopoo Drag, Vaporesso XROS 5, Uwell Caliburn A2",
-      link: "/products?category=pods",
+      link: "/products",
     },
     {
       name: "Nicotine Salt E-Liquids",
       desc: "Smooth throat-hit nic salt formulations imported from renowned international flavor houses.",
       brands: "Nasty Juice, Elfliq Ice King, Tokyo Nic Salts",
-      link: "/products?category=eliquids",
+      link: "/products",
     },
     {
       name: "Pods, Coils & Accessories",
